@@ -54,6 +54,6 @@ Reproduction environment for the saved run: Windows, Python 3.14.6, OpenCV 4.14.
 
 ## Hardware references
 
-The replay uses the main-body model of the **OpenFlexure Microscope v7.0.0-beta6** by Richard Bowman, Julian Stirling and the OpenFlexure Community (CERN-OHL-S-2.0). The MCP tools, focus recording and browser replay are PocketFluor's contribution. See [third-party notices](THIRD_PARTY.md).
+The stage illustration uses the OpenFlexure v7.0.0-beta6 body model from the OpenFlexure Community (CERN-OHL-S-2.0). [Source and notices](THIRD_PARTY.md).
 
 The [parts and PCBWay ordering guide](docs/SOURCING.md) covers the OpenFlexure low-cost transmitted-light reference build in Japan. The [Fusion enclosure study](cad/README.md) documents PocketFluor Rev B.
