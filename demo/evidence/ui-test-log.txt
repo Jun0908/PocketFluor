@@ -1,0 +1,1 @@
+Offline load, validation, changed peak, zero score, keyboard selection, view switch, pause, replay, recapture, log, language and mobile: OK

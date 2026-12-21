@@ -1,0 +1,32 @@
+﻿OpenFlexure Microscope v7.0.0-beta6, motorised low-cost optics
+Richard Bowman, Julian Stirling and the OpenFlexure Community
+©2026 Richard Bowman and Julian Stirling (assembly instructions)
+Licence CERN-OHL-S-2.0, see LICENSE.txt
+https://build.openflexure.org/openflexure-microscope/v7.0.0-beta6/license.html
+Complete design source
+https://gitlab.com/openflexure/openflexure-microscope/-/tree/v7.0.0-beta6
+STLs distributed unchanged. Japanese notes and renderings prepared for PocketFluor.
+https://build.openflexure.org/openflexure-microscope/v7.0.0-beta6/low-cost-stls.zip
+SHA-256 b5ada198c18c87be374e62544fb650f69e1478e8ca27d39d7a6dace59ef78558
+https://build.openflexure.org/openflexure-microscope/v7.0.0-beta6/models/leg_test.stl
+https://build.openflexure.org/openflexure-microscope/v7.0.0-beta6/models/nut_trap_test.stl
+3eed8e3ea3e065ccfaa6f384a61acd48422c2ed50e60aad1c48af8a2d9192757  01_TEST/leg_test.stl
+d56fc5a42a9ca6321744bde3deac99691132cc5fc4507403438cb142e93b03af  01_TEST/nut_trap_test.stl
+e469d985f22f2440463e6edcbbace1c5f2b4d8f916c5b0b478e7d863604731d7  02_MAIN/main_body.stl
+7b8c1f8597ce9bd92558706d1d83c857d7824231cf02c9ca58f6ede02325fcfd  02_MAIN/microscope_stand.stl
+c2d91d44fc0f2fb1c6aae6d050de429a55e015555d7b1e3d1e43a1b8938069e9  02_MAIN/electronics_drawer-pi4_sanga_stack_11mm.stl
+f764c12abca30a12138667259b0a048eeefcce58634a7a4e15a1a31324f99ad7  02_MAIN/camera_platform_picamera_2_pilens.stl
+b273c852a36fbb589ee42e398da39ea7ad5cedb6d9c604652a7f3a879089b191  02_MAIN/lens_spacer_picamera_2_pilens.stl
+038d675ff9c9dfb2ded9c5457cbb9bbd258086e5364ce998bc45d670bafd621d  02_MAIN/sample_clips.stl
+85643de94283881378c1b58a85943ddea338fa59a47f1e131c4282244cf5f7a1  02_MAIN/large_gears.stl
+193cce5e94713901935b335a88d1ed7e4a87a3b29bffb9a1fbd424e7812f306f  02_MAIN/small_gears.stl
+ca258994a3618b74103050b9a2a3b47c713601ec2e328402f7ab24ae9b68c22e  02_MAIN/feet.stl
+bb4df3f33dbf0694154667724114f6d8f9c47f5ba17a8c1efb0cf8e8f028794c  02_MAIN/cable_tidies.stl
+7bea45e0b94003789089bf90a23ecadef65bd3ae3c969bb1ce03f8cf52f30ae7  02_MAIN/illumination_dovetail.stl
+2bf912e6c9e1f3670a9957ba0c4c0599b7317944100365303e80a1341be4ce69  02_MAIN/condenser.stl
+a3621a887abcdbc471e31edcd95ca2398203e73c6f6b3140221b74ba92338256  02_MAIN/condenser_board_spacer.stl
+400911ff163c735be9f1d2bde3f149288867859bd87c65befeaa3c0b00510b74  02_MAIN/condenser_lid.stl
+2b7cca6bfece9482669dfc7b5da9aa4d0d79233d1195039950ada86e93766d65  02_MAIN/illumination_thumbscrew.stl
+ae65c6131b70fc958a0e9933d305372f33735cbf333e216a921bff9c56d0c43b  02_MAIN/actuator_assembly_tools.stl
+ad1c6f8b8c8b4739611bfb2b936eff0eeade92e315b9a80d56f6cee8764bf544  02_MAIN/gear_tools.stl
+e989fa30f197cc6003a27eaaa37ee666bb078487f059592f931a42701979d73d  02_MAIN/lens_tool.stl

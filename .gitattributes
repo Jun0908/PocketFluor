@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.f3d binary
+*.png binary
+*.mp4 binary
+# Preserve the exact bytes used for the published SHA-256 checks.
+demo/evidence/run-*.json -text !eol

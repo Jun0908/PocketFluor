@@ -1,0 +1,10 @@
+test_manual_selection_only (test_focus_demo.ScanTests.test_manual_selection_only) ... ok
+test_stage_limits_and_focus (test_focus_demo.ScanTests.test_stage_limits_and_focus) ... ok
+test_uniform_input_reports_failure (test_focus_demo.ScanTests.test_uniform_input_reports_failure) ... ok
+test_simulated_autofocus_over_stdio (test_focus_demo.ServerTests.test_simulated_autofocus_over_stdio) ... ok
+test_return_and_recapture_at_each_possible_peak (test_focus_sweep.ShiftedPeakTests.test_return_and_recapture_at_each_possible_peak) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.782s
+
+OK

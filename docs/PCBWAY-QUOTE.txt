@@ -1,0 +1,14 @@
+Product description
+FDM parts for the OpenFlexure Microscope v7.0.0-beta6, low-cost optics configuration.
+
+Please quote the two test STLs and the 18 production STLs separately. Quote one complete set per production STL, including all separate parts in files that contain several tools, gears or feet. Please confirm the minimum feature limits, any multi-part handling fees, build time and shipping to Japan.
+
+Use opaque black PLA, dimensions in millimetres and 100% scale. Please use a 0.4 mm nozzle, 0.2 mm layers, the supplied build orientation and no supports or finishing. Preserve the pre-modelled brims of the main body and the leg test. Please do not add a brim to parts that already have one. Use a 0.001 mm slice gap closing radius in PrusaSlicer or equivalent gap preservation.
+
+Please keep the flexures, lens grippers and separate components free to move. Review the sliced main body and stand, particularly the first layer, the flexures and the region near Z 26–28 mm of the main body. Send a preview before production and confirm any proposed geometry, material or orientation changes.
+
+Design credit
+Richard Bowman, Julian Stirling and the OpenFlexure Community. CERN-OHL-S-2.0.
+https://gitlab.com/openflexure/openflexure-microscope/-/tree/v7.0.0-beta6
+https://build.openflexure.org/openflexure-microscope/v7.0.0-beta6/low_cost_microscope/printing.html
+
