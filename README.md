@@ -1,10 +1,12 @@
 # PocketFluor
 
-PocketFluor is a microscope autofocus demo controlled through the Model Context Protocol (MCP). It scores nine synthetic frames, returns the simulated Z stage to the sharpest position, captures a fresh frame and saves a record that can be replayed offline.
+**See how an autofocus scan chose its result.** PocketFluor saves each frame the software scores, the position it selects, and a fresh frame captured after returning to that position.
 
-![Replay of the autofocus run, showing the simulated OpenFlexure stage, the selected frame and the sharpness curve](demo/replay.png)
+![The first simulated frame and the fresh capture at the best-scoring step](demo/focus-comparison.png)
 
-[Demo video](demo/autofocus.mp4) · [Saved MCP tool calls](demo/evidence/mcp-llm.json) · [Hardware sourcing in Japan](docs/SOURCING.md) · [日本語](docs/README.ja.md)
+In the PC demo, Codex called `get_status` and `autofocus` through the Model Context Protocol (MCP). The simulated stage completed a nine-position sweep and returned to **+1**, the highest-scoring step in the run. The browser replay lets you select any step and inspect the corresponding synthetic frame.
+
+[Demo video](demo/autofocus.mp4) · [MCP run log](demo/evidence/mcp-llm.json) · [Full replay screen](demo/replay.png) · [日本語](docs/README.ja.md)
 
 ## Reproduce the PC demo
 
@@ -38,7 +40,7 @@ Try asking: “Check that PocketFluor is in simulation mode, find the sharpest v
 2. The autofocus worker sweeps steps −4 through +4. For each frame, it converts the central half of the image in each dimension to grayscale and scores it with the variance of the Laplacian.
 3. The worker returns to the step with the highest score and captures another frame. A JSON record stores both the focus curve and the images. A local HTML page replays this record.
 
-In the saved [Codex run](demo/evidence/mcp-llm.json), the sharpest view was at **+1**, with a score of **9,137.817**. The simulator finished the nine-position sweep and then returned to **+1**. The positions are simulation steps. The score measures image detail in this synthetic target.
+The saved [Codex run](demo/evidence/mcp-llm.json) records a maximum score of **9,137.817**. The score measures image detail within the synthetic target.
 
 ## Run the tests
 
@@ -50,8 +52,8 @@ The [recorded run](demo/evidence/test-log.txt) passed all five tests, including 
 
 Reproduction environment for the saved run: Windows, Python 3.14.6, OpenCV 4.14.0.94, NumPy 2.5.5 and MCP SDK 1.30.0.
 
-## Hardware resources
+## Hardware references
 
-The [Japan sourcing guide](docs/SOURCING.md) lists parts and print ordering for the independent OpenFlexure v7.0.0-beta6 low-cost transmitted-light reference build. The [Fusion enclosure study](cad/README.md) documents an earlier PocketFluor mechanical design.
+The replay uses the main-body model of the **OpenFlexure Microscope v7.0.0-beta6** by Richard Bowman, Julian Stirling and the OpenFlexure Community (CERN-OHL-S-2.0). The MCP tools, focus recording and browser replay are PocketFluor's contribution. See [third-party notices](THIRD_PARTY.md).
 
-The microscope body in the replay is rendered from the OpenFlexure Microscope design by Richard Bowman, Julian Stirling and the OpenFlexure Community. See [third-party notices](THIRD_PARTY.md).
+The [parts and PCBWay ordering guide](docs/SOURCING.md) covers the OpenFlexure low-cost transmitted-light reference build in Japan. The [Fusion enclosure study](cad/README.md) documents PocketFluor Rev B.
