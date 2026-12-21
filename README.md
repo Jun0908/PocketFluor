@@ -6,7 +6,7 @@
 
 In the PC demo, Codex called `get_status` and `autofocus` through the Model Context Protocol (MCP). The simulated stage completed a nine-position sweep and returned to **+1**, the highest-scoring step in the run. The browser replay lets you select any step and inspect the corresponding synthetic frame.
 
-[Demo video](demo/autofocus.mp4) · [MCP run log](demo/evidence/mcp-llm.json) · [Full replay screen](demo/replay.png) · [日本語](docs/README.ja.md)
+[Demo video](demo/autofocus.mp4) · [MCP run log](demo/evidence/mcp-llm.json) · [Full replay screen](demo/replay.png) · [Editable Fusion CAD](cad/README.md) · [日本語](docs/README.ja.md)
 
 ## Reproduce the PC demo
 
